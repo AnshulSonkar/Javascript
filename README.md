@@ -1,9 +1,1 @@
-﻿#Practise
-# DOM-Manipulation-Event-Handling
-# DOM-Manipulation-Event-Handling
-# Dom-manipulation-event
-# Js-form-handling-and-validation
-# Js-local-storage-
-# Js-local-storage
-# Js-JSON-Handling
-# Js-fetch
+﻿# JS Practise
